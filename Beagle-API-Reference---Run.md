@@ -105,6 +105,7 @@ Here is a single run using the parameter `full=true`
 : This field can be ignored
 
 ## Querying the run api
+You can query the run api through the endpoint mentioned above. Here is a description of the parameters you can use with that query.
 
 `page`
 : The page number to view on the paginated results
