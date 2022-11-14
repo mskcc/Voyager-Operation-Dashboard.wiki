@@ -103,3 +103,50 @@ Here is a single run using the parameter `full=true`
 
 `message`
 : This field can be ignored
+
+## Querying the run api
+
+`page`
+: The page number to view on the paginated results
+
+`page_size`
+: The number of results per page on the paginated results
+
+`status`
+: Filter the results be status, accepts any valid status name
+
+`job_group`
+: Limit the search to specific projects. Accepts a list of valid job group uuids.
+
+`apps`
+: Only show results for specific pipelines. Accepts a list of valid app uuids
+
+`ports`
+: This field can be ignored
+
+`tags`
+: Filter results by tag/value. This needs to be in the `name:value` format. For example, for the run above you would use: `assay:CMO-CH`
+
+`request_ids`
+: Filter results by request id
+
+`sample_ids`
+: Filter results by sample id
+
+`jira_ids`
+: Filter results by jira id
+
+`run_ids`
+: List runs to be included in this query
+
+`values_run`
+: Get the value of keys in the run. Use underscore for child objects. For example, to get all requestIds you would use `tags__igoRequestId`
+
+`run_distribution`
+: This field can be ignored
+
+`full`
+: Show all information for a particular run. If not set to true, it will return a truncated response.
+
+`count`
+: Show the number of run objects that satisfy the query
