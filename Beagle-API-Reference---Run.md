@@ -150,3 +150,24 @@ Here is a single run using the parameter `full=true`
 
 `count`
 : Show the number of run objects that satisfy the query
+
+`created_date_timedelta`
+: Show only runs that were created this many hours from now
+
+> **Note**: For time inputs use the `YYYY-MM-DDThh:mm:ssTZD` format. Such as: `2022-11-09T14:45:43.495240-05:00`
+
+`created_date_gt`
+: Show only runs created after this date.
+
+`created_date_lt`
+: Show only runs created before this date.
+
+`modified_date_timedelta`
+: Show only runs that were modified this many hours from now
+
+`modified_date_gt`
+: Show only runs modified after this date.
+
+`modified_date_lt`
+: Show only runs modified before this date.
+
